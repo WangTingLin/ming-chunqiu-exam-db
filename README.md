@@ -19,8 +19,7 @@ Ming Dynasty Civil Examination *Spring and Autumn Annals* Question Database
 
 | 網址 | 說明 |
 |------|------|
-| <https://wangtinglin.github.io/ming-chunqiu-exam-db/> | 完整檢索介面 |
-| <https://wangtinglin.github.io/ming-chunqiu-exam-db/public.html> | 公開精簡版 |
+| <https://wangtinglin.github.io/ming-chunqiu-exam-db/> | 檢索介面 |
 | <https://wangtinglin.github.io/ming-chunqiu-exam-db/data.json> | 原始資料（可供程式直接讀取） |
 | <https://doi.org/10.5281/zenodo.22186744> | Zenodo 長期典藏頁（引用用） |
 
@@ -39,10 +38,18 @@ Ming Dynasty Civil Examination *Spring and Autumn Annals* Question Database
 ```
 .
 ├── data.json           # 資料庫主體（JSON 陣列，702 筆）
-├── index.html          # 資料庫檢索介面（完整版）
-├── public.html         # 公開版檢索頁（精簡）
+├── index.html          # 檢索介面（唯讀，即線上公開版）
+├── edit.html           # 編修介面（僅供維護者在本機使用，見下）
 └── chunqiu-analysis/   # 搭股數量的統計分析（t 檢定、效果量、變點檢測）
 ```
+
+### 關於 `edit.html`
+
+`edit.html` 供資料維護者新增、修改、刪除題目，並可用 GitHub Token 將 `data.json` 同步回本倉庫。
+
+由於它會處理存取憑證，**只能在本機開啟使用**：下載本倉庫後以瀏覽器開啟該檔即可。程式已內建來源檢查，透過 GitHub Pages 等公開網址開啟時，同步功能與 Token 輸入介面一律停用 —— 公開來源的 `localStorage` 並非存放憑證的安全位置。
+
+需要建立 Token 時，請使用 [fine-grained token](https://github.com/settings/personal-access-tokens/new)，Repository access 只勾選本倉庫，權限只給 `Contents: Read and write`，並設定到期日。
 
 ## 資料格式
 
@@ -112,7 +119,7 @@ print(sum(len(q["stocks"]) for q in questions))  # 1747
 
 ## 統計分析
 
-`chunqiu-analysis/` 收錄博士論文第四章的統計分析程式碼與資料，以成化十四年（1478）為分界檢定搭股數量的變化，並以五種變點檢測演算法交叉驗證結構斷裂點。詳見該目錄下的 README。
+`chunqiu-analysis/` 收錄搭股數量的統計分析程式碼與資料，以成化十四年（1478）為分界檢定搭股數量的變化，並以五種變點檢測演算法交叉驗證結構斷裂點。詳見該目錄下的 README。
 
 ## 引用
 
@@ -140,8 +147,6 @@ BibTeX：
   url       = {https://doi.org/10.5281/zenodo.22186744}
 }
 ```
-
-本資料庫為博士論文之研究成果。
 
 本倉庫附有 `CITATION.cff`，GitHub 頁面右側的「Cite this repository」可直接產生 BibTeX 與 APA 格式。
 

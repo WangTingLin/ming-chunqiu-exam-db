@@ -39,13 +39,3 @@ keywords:
   - Confucian classics
 version: "1.0.0"
 date-released: "2026-08-31"
-references:
-  - type: thesis
-    title: "明代科舉春秋義研究"
-    thesis-type: "博士論文"
-    authors:
-      - family-names: "王"
-        given-names: "亭林"
-    institution:
-      name: "國立臺灣師範大學中國文學系"
-    year: 2026
