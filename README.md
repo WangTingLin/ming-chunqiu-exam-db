@@ -13,6 +13,17 @@ Ming Dynasty Civil Examination *Spring and Autumn Annals* Question Database
 
 資料來源包括《天一閣藏明代科舉錄選刊・會試錄》、《明代登科錄彙編》、上海圖書館藏本、硃卷等。
 
+## 線上使用
+
+檢索介面已部署於 GitHub Pages，免安裝直接開啟：
+
+| 網址 | 說明 |
+|------|------|
+| <https://wangtinglin.github.io/ming-chunqiu-exam-db/> | 完整檢索介面 |
+| <https://wangtinglin.github.io/ming-chunqiu-exam-db/public.html> | 公開精簡版 |
+| <https://wangtinglin.github.io/ming-chunqiu-exam-db/data.json> | 原始資料（可供程式直接讀取） |
+| <https://doi.org/10.5281/zenodo.22186744> | Zenodo 長期典藏頁（引用用） |
+
 ## 收錄範圍
 
 | 考試類別 | 題數 |
@@ -28,9 +39,8 @@ Ming Dynasty Civil Examination *Spring and Autumn Annals* Question Database
 ```
 .
 ├── data.json           # 資料庫主體（JSON 陣列，702 筆）
-├── index.html          # 資料庫檢索介面
-├── index-v2.html       # 檢索介面（改版）
-├── public.html         # 公開版檢索頁
+├── index.html          # 資料庫檢索介面（完整版）
+├── public.html         # 公開版檢索頁（精簡）
 └── chunqiu-analysis/   # 搭股數量的統計分析（t 檢定、效果量、變點檢測）
 ```
 
@@ -88,7 +98,7 @@ Ming Dynasty Civil Examination *Spring and Autumn Annals* Question Database
 
 ## 使用方式
 
-直接以瀏覽器開啟 `index.html` 即可檢索；或於程式中讀取 `data.json`：
+線上版見上方「線上使用」；也可下載本倉庫後直接以瀏覽器開啟 `index.html`。於程式中讀取 `data.json`：
 
 ```python
 import json
