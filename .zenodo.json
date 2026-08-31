@@ -1,0 +1,29 @@
+{
+  "upload_type": "dataset",
+  "title": "明代科舉《春秋》義題目資料庫 (Ming Dynasty Civil Examination Spring and Autumn Annals Question Database)",
+  "description": "<p>蒐羅明代科舉會試與鄉試中《春秋》一經的義題，共 702 道試題、1,747 條搭股，跨越 121 個科年（洪武四年 1371 至天啟七年 1627）。逐題著錄各搭股所本之《春秋》經文條目，標注所屬公、年及原文，以供搭股形態的量化分析。收錄範圍：會試 225 題、應天鄉試 245 題、順天鄉試 116 題、江西鄉試 116 題。資料來源包括《天一閣藏明代科舉錄選刊・會試錄》、《明代登科錄彙編》、上海圖書館藏本、硃卷等。附搭股數量的統計分析程式碼（t 檢定、效果量、變點檢測）。</p><p>A structured database of 702 examination questions on the <em>Spring and Autumn Annals</em> (Chunqiu) drawn from Ming dynasty metropolitan and provincial civil service examinations (1371-1627), with all 1,747 constituent classical passages individually encoded by duke, regnal year, and text. Includes statistical analysis code for the composite-passage (dagu) counts.</p>",
+  "creators": [
+    {
+      "name": "王亭林 (Wang, Ting-Lin)",
+      "affiliation": "國立臺灣師範大學中國文學系 (National Taiwan Normal University)"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "zho",
+  "keywords": [
+    "明代",
+    "科舉",
+    "春秋學",
+    "經學",
+    "搭股",
+    "數位人文",
+    "Ming dynasty",
+    "civil service examination",
+    "Chunqiu",
+    "Confucian classics",
+    "digital humanities"
+  ],
+  "communities": [],
+  "notes": "本資料庫為博士論文《明代科舉春秋義研究》（國立臺灣師範大學中國文學系，2026）之研究成果。"
+}
