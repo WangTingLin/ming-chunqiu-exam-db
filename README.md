@@ -125,14 +125,14 @@ print(sum(len(q["stocks"]) for q in questions))  # 1747
 
 如使用本資料庫，請引用：
 
-> 王亭林（2026）。《明代科舉〈春秋〉義題目資料庫》（版本 1.0.0）〔資料集〕。Zenodo。https://doi.org/10.5281/zenodo.22186744
+> 王亭林（2026）。《明代科舉〈春秋〉義題目資料庫》（版本 1.1.0）〔資料集〕。Zenodo。https://doi.org/10.5281/zenodo.22186744
 
 本資料庫已於 Zenodo 長期典藏，具永久識別碼：
 
 | DOI | 指向 | 使用時機 |
 |-----|------|---------|
 | [10.5281/zenodo.22186744](https://doi.org/10.5281/zenodo.22186744) | 所有版本（concept DOI） | 一般引用、徽章連結 |
-| [10.5281/zenodo.22186745](https://doi.org/10.5281/zenodo.22186745) | v1.0.0（version DOI） | 論文中須標明所用之確切版本時 |
+| 各版本另有專屬 version DOI | 特定版本 | 須標明所用之確切版本時，見 Zenodo 頁面右側 Versions |
 
 BibTeX：
 
@@ -142,7 +142,7 @@ BibTeX：
   title     = {明代科舉《春秋》義題目資料庫},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {1.0.0},
+  version   = {1.1.0},
   doi       = {10.5281/zenodo.22186744},
   url       = {https://doi.org/10.5281/zenodo.22186744}
 }
