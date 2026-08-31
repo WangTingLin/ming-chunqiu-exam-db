@@ -16,6 +16,15 @@ authors:
     affiliation: "國立臺灣師範大學中國文學系 (Department of Chinese, National Taiwan Normal University)"
     # orcid: "https://orcid.org/0000-0000-0000-0000"   # 申請 ORCID 後填入並取消註解
 repository-code: "https://github.com/WangTingLin/ming-chunqiu-exam-db"
+url: "https://doi.org/10.5281/zenodo.22186744"
+doi: "10.5281/zenodo.22186745"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.22186744"
+    description: "本資料庫所有版本的 concept DOI（永遠指向最新版）"
+  - type: doi
+    value: "10.5281/zenodo.22186745"
+    description: "版本 1.0.0 的 DOI"
 license: CC-BY-4.0
 keywords:
   - 明代
