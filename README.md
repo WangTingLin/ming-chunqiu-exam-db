@@ -7,7 +7,7 @@ Ming Dynasty Civil Examination *Spring and Autumn Annals* Question Database
 
 ## 簡介
 
-本資料庫蒐羅明代科舉考試中《春秋》一經的義題，涵蓋會試與鄉試，共 **1,679 道試題**、**4,244 條搭股**，跨越 **126 個科年**，起自洪武四年（1371），迄於崇禎十二年（1639）。
+本資料庫蒐羅明代科舉考試中《春秋》一經的義題，涵蓋會試與鄉試，共 **1,679 道試題**、**4,100 條搭股**，跨越 **126 個科年**，起自洪武四年（1371），迄於崇禎十二年（1639）。
 
 所謂「搭股」，指一道《春秋》義題由《春秋》經文中數條不相連屬的記事拼合而成。本資料庫逐題著錄其構成之經文條目，並標注各條所屬公、年及原文，以供搭股形態的量化分析。
 
@@ -129,7 +129,7 @@ with open("data.json", encoding="utf-8") as f:
     questions = json.load(f)
 
 print(len(questions))                      # 1679
-print(sum(len(q["stocks"]) for q in questions))  # 4244
+print(sum(len(q["stocks"]) for q in questions))  # 4100
 ```
 
 ## 統計分析
@@ -140,7 +140,7 @@ print(sum(len(q["stocks"]) for q in questions))  # 4244
 
 如使用本資料庫，請引用：
 
-> 王亭林（2026）。《明代科舉〈春秋〉義題目資料庫》（版本 1.2.0）〔資料集〕。Zenodo。https://doi.org/10.5281/zenodo.22186744
+> 王亭林（2026）。《明代科舉〈春秋〉義題目資料庫》（版本 1.2.1）〔資料集〕。Zenodo。https://doi.org/10.5281/zenodo.22186744
 
 本資料庫已於 Zenodo 長期典藏，具永久識別碼：
 
@@ -157,7 +157,7 @@ BibTeX：
   title     = {明代科舉《春秋》義題目資料庫},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {1.2.0},
+  version   = {1.2.1},
   doi       = {10.5281/zenodo.22186744},
   url       = {https://doi.org/10.5281/zenodo.22186744}
 }
