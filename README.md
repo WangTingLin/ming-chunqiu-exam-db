@@ -7,7 +7,7 @@ Ming Dynasty Civil Examination *Spring and Autumn Annals* Question Database
 
 ## 簡介
 
-本資料庫蒐羅明代科舉考試中《春秋》一經的義題，涵蓋會試與鄉試，共 **1,678 道試題**、**4,242 條搭股**，跨越 **126 個科年**，起自洪武四年（1371），迄於崇禎十二年（1639）。
+本資料庫蒐羅明代科舉考試中《春秋》一經的義題，涵蓋會試與鄉試，共 **1,679 道試題**、**4,244 條搭股**，跨越 **126 個科年**，起自洪武四年（1371），迄於崇禎十二年（1639）。
 
 所謂「搭股」，指一道《春秋》義題由《春秋》經文中數條不相連屬的記事拼合而成。本資料庫逐題著錄其構成之經文條目，並標注各條所屬公、年及原文，以供搭股形態的量化分析。
 
@@ -42,9 +42,9 @@ Ming Dynasty Civil Examination *Spring and Autumn Annals* Question Database
 | 廣東鄉試 | 24 | 89 |
 | 廣西鄉試 | 15 | 60 |
 | 雲貴鄉試 | 7 | 32 |
-| 雲南鄉試 | 8 | 32 |
+| 雲南鄉試 | 8 | 33 |
 | 貴州鄉試 | 9 | 37 |
-| **合計** | **428** | **1,678** |
+| **合計** | **428** | **1,679** |
 
 「雲貴鄉試」指雲南、貴州合試之科（今存弘治十四年至嘉靖十六年）；貴州自嘉靖十六年起另開鄉試，此後分為「雲南鄉試」與「貴州鄉試」（依各科錄原題）。
 
@@ -52,7 +52,7 @@ Ming Dynasty Civil Examination *Spring and Autumn Annals* Question Database
 
 ```
 .
-├── data.json           # 資料庫主體（JSON 陣列，1,678 筆）
+├── data.json           # 資料庫主體（JSON 陣列，1,679 筆）
 ├── index.html          # 檢索介面（唯讀，即線上公開版）
 ├── edit.html           # 編修介面（僅供維護者在本機使用，見下）
 └── chunqiu-analysis/   # 搭股數量的統計分析（t 檢定、效果量、變點檢測）
@@ -128,8 +128,8 @@ import json
 with open("data.json", encoding="utf-8") as f:
     questions = json.load(f)
 
-print(len(questions))                      # 1678
-print(sum(len(q["stocks"]) for q in questions))  # 4242
+print(len(questions))                      # 1679
+print(sum(len(q["stocks"]) for q in questions))  # 4244
 ```
 
 ## 統計分析

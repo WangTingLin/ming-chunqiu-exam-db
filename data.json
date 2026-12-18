@@ -52715,6 +52715,34 @@
     ]
   },
   {
+    "id": 1679,
+    "examType": "雲南鄉試",
+    "session": 5,
+    "examYear": "萬曆四年",
+    "questionSeq": 4,
+    "stockCount": 2,
+    "fullText": "春王正月暨齊平／春王三月及齊平",
+    "source": "原本影像",
+    "stocks": [
+      {
+        "seq": 1,
+        "code": "j-7-1",
+        "duke": "昭公",
+        "year": 7,
+        "text": "春王正月暨齊平",
+        "abbrev": ""
+      },
+      {
+        "seq": 2,
+        "code": "k-10-1",
+        "duke": "定公",
+        "year": 10,
+        "text": "春王三月及齊平",
+        "abbrev": ""
+      }
+    ]
+  },
+  {
     "id": 1630,
     "examType": "雲南鄉試",
     "session": 6,
