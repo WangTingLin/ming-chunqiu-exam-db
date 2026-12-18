@@ -7,11 +7,11 @@ Ming Dynasty Civil Examination *Spring and Autumn Annals* Question Database
 
 ## 簡介
 
-本資料庫蒐羅明代科舉考試中《春秋》一經的義題，涵蓋會試與鄉試，共 **702 道試題**、**1,747 條搭股**，跨越 **121 個科年**，起自洪武四年（1371），迄於天啟七年（1627）。
+本資料庫蒐羅明代科舉考試中《春秋》一經的義題，涵蓋會試與鄉試，共 **1,678 道試題**、**4,242 條搭股**，跨越 **126 個科年**，起自洪武四年（1371），迄於崇禎十二年（1639）。
 
 所謂「搭股」，指一道《春秋》義題由《春秋》經文中數條不相連屬的記事拼合而成。本資料庫逐題著錄其構成之經文條目，並標注各條所屬公、年及原文，以供搭股形態的量化分析。
 
-資料來源包括《天一閣藏明代科舉錄選刊・會試錄》、《明代登科錄彙編》、上海圖書館藏本、硃卷等。
+資料來源包括《天一閣藏明代科舉錄選刊》會試錄、鄉試錄（點校本）、《明代登科錄彙編》、《中國科舉錄匯編》，以及天一閣、國家圖書館、上海圖書館、日本內閣文庫、美國國會圖書館、加州大學等處藏本影像、硃卷等。
 
 ## 線上使用
 
@@ -25,19 +25,34 @@ Ming Dynasty Civil Examination *Spring and Autumn Annals* Question Database
 
 ## 收錄範圍
 
-| 考試類別 | 題數 |
-|---------|-----:|
-| 會試 | 225 |
-| 應天鄉試 | 245 |
-| 順天鄉試 | 116 |
-| 江西鄉試 | 116 |
-| **合計** | **702** |
+| 考試類別 | 科數 | 題數 |
+|---------|-----:|-----:|
+| 會試 | 59 | 225 |
+| 順天鄉試 | 32 | 129 |
+| 應天鄉試 | 62 | 245 |
+| 浙江鄉試 | 33 | 130 |
+| 江西鄉試 | 36 | 121 |
+| 福建鄉試 | 22 | 90 |
+| 湖廣鄉試 | 16 | 64 |
+| 河南鄉試 | 26 | 103 |
+| 山東鄉試 | 27 | 110 |
+| 山西鄉試 | 22 | 88 |
+| 陝西鄉試 | 19 | 77 |
+| 四川鄉試 | 11 | 46 |
+| 廣東鄉試 | 24 | 89 |
+| 廣西鄉試 | 15 | 60 |
+| 雲貴鄉試 | 7 | 32 |
+| 雲南鄉試 | 8 | 32 |
+| 貴州鄉試 | 9 | 37 |
+| **合計** | **428** | **1,678** |
+
+「雲貴鄉試」指雲南、貴州合試之科（今存弘治十四年至嘉靖十六年）；貴州自嘉靖十六年起另開鄉試，此後分為「雲南鄉試」與「貴州鄉試」（依各科錄原題）。
 
 ## 檔案結構
 
 ```
 .
-├── data.json           # 資料庫主體（JSON 陣列，702 筆）
+├── data.json           # 資料庫主體（JSON 陣列，1,678 筆）
 ├── index.html          # 檢索介面（唯讀，即線上公開版）
 ├── edit.html           # 編修介面（僅供維護者在本機使用，見下）
 └── chunqiu-analysis/   # 搭股數量的統計分析（t 檢定、效果量、變點檢測）
@@ -58,8 +73,8 @@ Ming Dynasty Civil Examination *Spring and Autumn Annals* Question Database
 | 欄位 | 型別 | 說明 |
 |------|------|------|
 | `id` | number | 流水號 |
-| `examType` | string | 考試類別（會試／應天鄉試／順天鄉試／江西鄉試） |
-| `session` | number | 科次 |
+| `examType` | string | 考試類別（會試、各省鄉試，如應天鄉試、浙江鄉試、雲貴鄉試） |
+| `session` | number | 科次（同一考試類別內依年代排序的序號） |
 | `examYear` | string | 科年（年號紀年） |
 | `questionSeq` | number | 該科中的題序 |
 | `stockCount` | number | 搭股數 |
@@ -72,9 +87,9 @@ Ming Dynasty Civil Examination *Spring and Autumn Annals* Question Database
 | 欄位 | 型別 | 說明 |
 |------|------|------|
 | `seq` | number | 股序 |
-| `code` | string | 經文編碼（公別代碼-年-條次） |
+| `code` | string | 經文編碼（公別代碼-年-條次）；無法對應者留空 |
 | `duke` | string | 所屬公（如「僖公」） |
-| `year` | number | 該公在位年數 |
+| `year` | number | 該公在位年數（原題未注明者為 null） |
 | `text` | string | 該股經文 |
 | `abbrev` | string | 題目中的節略形式（若有） |
 
@@ -113,8 +128,8 @@ import json
 with open("data.json", encoding="utf-8") as f:
     questions = json.load(f)
 
-print(len(questions))                      # 702
-print(sum(len(q["stocks"]) for q in questions))  # 1747
+print(len(questions))                      # 1678
+print(sum(len(q["stocks"]) for q in questions))  # 4242
 ```
 
 ## 統計分析
