@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "如使用本資料庫，請依下列資訊引用。If you use this database, please cite it as below."
 title: "明代科舉《春秋》義題目資料庫 (Ming Dynasty Civil Examination Spring and Autumn Annals Question Database)"
 abstract: >-
-  蒐羅明代科舉會試與鄉試中《春秋》一經的義題，共 1,679 道試題、4,070 條搭股，
+  蒐羅明代科舉會試與鄉試中《春秋》一經的義題，共 1,652 道試題、4,070 條搭股，
   涵蓋會試及順天、應天等十五處鄉試，跨越 126 個科年（洪武四年 1371 至崇禎十二年 1639）。
   逐題著錄各搭股所本之《春秋》經文條目，標注所屬公、年及原文，以供搭股形態的量化分析。
-  A structured database of 1,679 examination questions on the Spring and Autumn
+  A structured database of 1,652 examination questions on the Spring and Autumn
   Annals from Ming dynasty metropolitan and provincial civil examinations
   (1371-1639), with 4,070 constituent classical passages individually encoded.
 type: dataset
@@ -37,5 +37,5 @@ keywords:
   - civil service examination
   - Chunqiu
   - Confucian classics
-version: "1.2.1"
+version: "1.3.0"
 date-released: "2026-12-19"
