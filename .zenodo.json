@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
   "title": "明代科舉《春秋》義題目資料庫 (Ming Dynasty Civil Examination Spring and Autumn Annals Question Database)",
-  "description": "<p>蒐羅明代科舉會試與鄉試中《春秋》一經的義題，共 1,679 道試題、4,244 條搭股，跨越 126 個科年（洪武四年 1371 至崇禎十二年 1639）。逐題著錄各搭股所本之《春秋》經文條目，標注所屬公、年及原文，以供搭股形態的量化分析。收錄範圍：會試 225 題，順天、應天、浙江、江西、福建、湖廣、河南、山東、山西、陝西、四川、廣東、廣西、雲貴（雲南）、貴州鄉試共 1,454 題。資料來源包括《天一閣藏明代科舉錄選刊》會試錄、鄉試錄（點校本）、《明代登科錄彙編》、《中國科舉錄匯編》，以及天一閣、國家圖書館、上海圖書館、日本內閣文庫、美國國會圖書館等處藏本影像、硃卷等。附搭股數量的統計分析程式碼（t 檢定、效果量、變點檢測）。</p><p>A structured database of 1,679 examination questions on the <em>Spring and Autumn Annals</em> (Chunqiu) drawn from Ming dynasty metropolitan and provincial civil service examinations (1371-1639), with all 4,244 constituent classical passages individually encoded by duke, regnal year, and text. Includes statistical analysis code for the composite-passage (dagu) counts.</p>",
+  "description": "<p>蒐羅明代科舉會試與鄉試中《春秋》一經的義題，共 1,679 道試題、4,070 條搭股，跨越 126 個科年（洪武四年 1371 至崇禎十二年 1639）。逐題著錄各搭股所本之《春秋》經文條目，標注所屬公、年及原文，以供搭股形態的量化分析。收錄範圍：會試 225 題，順天、應天、浙江、江西、福建、湖廣、河南、山東、山西、陝西、四川、廣東、廣西、雲貴（雲南）、貴州鄉試共 1,454 題。資料來源包括《天一閣藏明代科舉錄選刊》會試錄、鄉試錄（點校本）、《明代登科錄彙編》、《中國科舉錄匯編》，以及天一閣、國家圖書館、上海圖書館、日本內閣文庫、美國國會圖書館等處藏本影像、硃卷等。附搭股數量的統計分析程式碼（t 檢定、效果量、變點檢測）。</p><p>A structured database of 1,679 examination questions on the <em>Spring and Autumn Annals</em> (Chunqiu) drawn from Ming dynasty metropolitan and provincial civil service examinations (1371-1639), with all 4,070 constituent classical passages individually encoded by duke, regnal year, and text. Includes statistical analysis code for the composite-passage (dagu) counts.</p>",
   "creators": [
     {
       "name": "王亭林 (Wang, Ting-Lin)",
